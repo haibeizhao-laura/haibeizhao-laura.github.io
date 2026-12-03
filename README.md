@@ -1,5 +1,5 @@
 # haibeizhao.com
-Personal academic website for Haibei (Laura) Zhao
+Personal academic website for Haibei Zhao
 
 The public healthcare operations overview is served at
 `/research/healthcare-operations.html`. Its reviewed source is
