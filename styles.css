@@ -97,6 +97,11 @@ h3,h4{font-size:17px;line-height:1.5;font-weight:600;margin:0 0 5px;letter-spaci
 
 
 .research-row{padding:22px 0}
+.timeline-row.presentation-row{padding:0}
+.presentation-row h3{text-wrap:balance}
+.presentation-row strong{font-weight:600}
+.presentation-row .presentation-resources{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 14px;margin-top:6px}
+.presentation-resources .research-resource-link{display:inline-block;padding:4px 0;font-size:13px}
 .entry-disclosure{border-top:1px solid var(--line)}
 .entry-disclosure summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;padding:16px 0;color:var(--accent);font-size:13px;font-weight:600;cursor:pointer}
 .entry-disclosure summary::-webkit-details-marker{display:none}
