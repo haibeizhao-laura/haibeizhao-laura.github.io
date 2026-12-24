@@ -144,7 +144,29 @@
   </main>
   <footer class="site-footer"><div><span>© <span id="year">2026</span> Haibei Zhao</span><a href="#about">Back to top <span aria-hidden="true">↑</span></a></div></footer>
   <!-- Cloudflare Web Analytics -->
-  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b3d4e0dda4741c49b52940d77ad7714"}'></script>
+  <script>
+(() => {
+  const key = 'haibei:analytics-opt-out';
+  const url = new URL(window.location.href);
+  const choice = url.searchParams.get('analytics');
+  if (choice === 'off' || choice === 'on') {
+    try {
+      if (choice === 'off') localStorage.setItem(key, '1');
+      else localStorage.removeItem(key);
+    } catch (_) {}
+    url.searchParams.delete('analytics');
+    history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+  }
+  try {
+    if (localStorage.getItem(key) === '1') return;
+  } catch (_) {}
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = '{"token":"4b3d4e0dda4741c49b52940d77ad7714"}';
+  document.head.append(beacon);
+})();
+</script>
   <!-- End Cloudflare Web Analytics -->
 </body>
 </html>

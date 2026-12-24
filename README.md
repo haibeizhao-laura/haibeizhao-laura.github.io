@@ -21,6 +21,12 @@ uses the `haibeizhao.com` domain property and `/sitemap.xml`. When moving the
 site again, update the canonical URLs, structured data, sitemap, robots file,
 analytics property, Search Console, and profile links together.
 
+To exclude future visits from one browser, open
+`https://haibeizhao.com/?analytics=off` in that browser. The site stores an
+opt-out flag in local storage and skips the Cloudflare beacon on both public
+pages. Open `https://haibeizhao.com/?analytics=on` to resume tracking. Past
+data and other browsers or devices are unaffected.
+
 The CV is not deployed. The CV icon opens an email request to
 `haibeizhao@ucla.edu`; share the PDF individually if the request is approved.
 Do not add a CV PDF to this public repository or its deployment assets.
