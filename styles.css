@@ -34,7 +34,7 @@ nav a[aria-current]:after{content:"";position:absolute;height:2px;bottom:15px;le
 .eyebrow{color:var(--muted);margin:0 0 17px}
 h1{font-family:"Playfair Display",Georgia,serif;font-size:56px;font-weight:400;letter-spacing:normal;line-height:1.25;margin:0 0 13px}
 .about{position:relative}
-.intro-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:58px;margin-top:33px}
+.intro-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:58px;margin-top:22px}
 .biography p{margin:0 0 18px}
 .biography strong{font-weight:600}
 .biography .accent-strong{color:var(--accent)}
@@ -56,7 +56,7 @@ h2{font-size:27px;line-height:1.35;font-weight:450;letter-spacing:-.65px;margin:
 .section-label{color:var(--muted);font-size:9px;letter-spacing:1.2px;text-align:right}
 
 
-.interest-keywords{list-style:none;margin:0;padding:0;max-width:900px;display:grid;grid-template-columns:max-content max-content;column-gap:14px;row-gap:2px;font-size:15px;line-height:1.85}
+.interest-keywords{list-style:none;margin:0;padding:0;max-width:900px;display:grid;grid-template-columns:max-content max-content;column-gap:14px;row-gap:2px;font-size:14px;line-height:1.65}
 .interest-keywords li:nth-child(even)::before{content:"·";margin-right:14px}
 @media(max-width:700px){.interest-keywords{grid-template-columns:1fr}.interest-keywords li:nth-child(even)::before{content:none}}
 .section-intro{color:var(--muted);font-size:14px;margin:0 0 10px}
@@ -120,9 +120,9 @@ h3,h4{font-size:17px;line-height:1.5;font-weight:600;margin:0 0 5px;letter-spaci
 .site-footer{margin-top:40px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
 .site-footer>div{max-width:1016px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center}
 .site-footer a{color:var(--muted)}
-@media(min-width:1400px){.page{padding-top:76px}.intro-layout{margin-top:38px}.content-section{margin-top:58px}}
+@media(min-width:1400px){.page{padding-top:76px}.intro-layout{margin-top:26px}.content-section{margin-top:58px}}
 @media(max-width:760px){.header-inner{min-height:65px}.header-controls{gap:13px}nav{gap:18px}nav a{font-size:12px;padding:20px 0}.page{padding-top:40px}h1{font-size:42px}.intro-layout{gap:28px;grid-template-columns:minmax(0,1fr) 190px}.profile{width:190px}.profile-portrait{width:190px;height:190px}.profile-caption{font-size:11px}.biography{font-size:15px}.section-label{font-size:8px}.work-row,.community-row,.timeline-row{grid-template-columns:139px minmax(0,1fr);gap:20px}}
-@media(max-width:580px){html{scroll-padding-top:90px}.header-inner{padding:0 22px}.header-controls{gap:13px}.theme-toggle{border:0;padding:0;width:36px}.page{padding:33px 22px 0}.eyebrow{font-size:8px;letter-spacing:1.1px;margin-bottom:16px}h1{font-size:clamp(24px,6.8vw,38px);letter-spacing:normal}.intro-layout{grid-template-columns:1fr;gap:27px;margin-top:26px}.profile{position:static;width:auto;grid-row:1;display:flex;flex-direction:column;align-items:center;gap:0}.profile-portrait{width:116px;height:116px}.profile .social-links{margin:10px 0 0}.profile-caption{padding:6px 0 0;font-size:11px;gap:3px;text-align:center}.location{font-size:10px;gap:3px;margin-top:5px}.location svg{width:11px;height:11px}.biography{font-size:15px;line-height:1.8}.biography p{margin-bottom:17px}.content-section{margin-top:40px}.section-heading{padding-bottom:11px;margin-bottom:18px}.section-label{display:none}h2{font-size:24px}.work-row{grid-template-columns:1fr;gap:8px;padding:21px 0}.work-category{padding:0;font-size:8px}.work-row p,.community-row p,.education-row p{font-size:13px}h3,h4{font-size:16px}.timeline-row{grid-template-columns:1fr;gap:8px;padding:20px 0}.timeline-row .date br{display:none}.timeline-row p{font-size:13px}.project-highlights{margin-top:22px}.subsection-heading{font-size:20px}.education-mark{display:none}.community-row{grid-template-columns:83px minmax(0,1fr);gap:15px}.date{font-size:10px}.community-row h3{font-size:15px}.site-footer>div{padding:21px 22px}}
+@media(max-width:580px){html{scroll-padding-top:90px}.header-inner{padding:0 22px}.header-controls{gap:13px}.theme-toggle{border:0;padding:0;width:36px}.page{padding:33px 22px 0}.eyebrow{font-size:8px;letter-spacing:1.1px;margin-bottom:16px}h1{font-size:clamp(24px,6.8vw,38px);letter-spacing:normal}.intro-layout{grid-template-columns:1fr;gap:27px;margin-top:20px}.profile{position:static;width:auto;grid-row:1;display:flex;flex-direction:column;align-items:center;gap:0}.profile-portrait{width:116px;height:116px}.profile .social-links{margin:10px 0 0}.profile-caption{padding:6px 0 0;font-size:11px;gap:3px;text-align:center}.location{font-size:10px;gap:3px;margin-top:5px}.location svg{width:11px;height:11px}.biography{font-size:15px;line-height:1.8}.biography p{margin-bottom:17px}.content-section{margin-top:40px}.section-heading{padding-bottom:11px;margin-bottom:18px}.section-label{display:none}h2{font-size:24px}.work-row{grid-template-columns:1fr;gap:8px;padding:21px 0}.work-category{padding:0;font-size:8px}.work-row p,.community-row p,.education-row p{font-size:13px}h3,h4{font-size:16px}.timeline-row{grid-template-columns:1fr;gap:8px;padding:20px 0}.timeline-row .date br{display:none}.timeline-row p{font-size:13px}.project-highlights{margin-top:22px}.subsection-heading{font-size:20px}.education-mark{display:none}.community-row{grid-template-columns:83px minmax(0,1fr);gap:15px}.date{font-size:10px}.community-row h3{font-size:15px}.site-footer>div{padding:21px 22px}}
 /* The single About link represents this page at every viewport width. */
 @media(max-width:760px){nav{position:static;display:flex;flex-direction:row;align-items:center;gap:0;padding:0;background:none;border:0}nav a{font-size:14px;padding:20px 0;font-weight:400}nav a[aria-current]:after{display:block;bottom:12px}.header-controls{gap:13px}}
 
