@@ -4,7 +4,7 @@ function updateThemeLabel() {
   const isDark = document.documentElement.dataset.theme === 'dark';
   themeButton.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} theme`);
   themeButton.title = themeButton.getAttribute('aria-label');
-  document.querySelector('meta[name="theme-color"]').content = isDark ? '#191e21' : '#f8f5ec';
+  document.querySelector('meta[name="theme-color"]').content = isDark ? '#191e21' : '#fbf9f4';
 }
 updateThemeLabel();
 themeButton.addEventListener('click', () => {

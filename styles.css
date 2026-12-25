@@ -1,6 +1,6 @@
 @font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/playfair-display-400.ttf") format("truetype")}
 /* A quiet academic layout, inspired by the supplied reference website. */
-:root{color-scheme:light;--bg:#f8f5ec;--text:#2b3032;--muted:#676f73;--accent:#315e71;--line:#dedfd9;--soft:#eff1eb;--portrait:#e7ece7;--portrait-ink:#496555;--header:rgba(248,245,236,.96);--tag:#f0f1ec;--social:#87827e}
+:root{color-scheme:light;--bg:#fbf9f4;--text:#2b3032;--muted:#676f73;--accent:#315e71;--line:#dedfd9;--soft:#eff1eb;--portrait:#e7ece7;--portrait-ink:#496555;--header:rgba(251,249,244,.96);--tag:#f0f1ec;--social:#87827e}
 :root[data-theme=dark]{color-scheme:dark;--bg:#191e21;--text:#e6e8e6;--muted:#a5afaf;--accent:#9ec4d3;--line:#384246;--soft:#222c2c;--portrait:#2e4038;--portrait-ink:#d0dfcf;--header:rgba(25,30,33,.96);--tag:#293336;--social:#b5bcba}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
